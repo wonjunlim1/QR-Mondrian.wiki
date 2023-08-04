@@ -53,4 +53,4 @@
 **Menu Edit View** 
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
-| PUT | [Edit menu](https://github.com/wonjunlim1/QR-Mondrian/wiki/Edit-Existing-Menu) |  `/menu_w/:restaurant_id/:branch_id/:menu_id/menu`|✅|
+| PUT | [Edit menu](https://github.com/wonjunlim1/QR-Mondrian/wiki/Edit-Menu) |  `/menu_w/:restaurant_id/:branch_id/:menu_id/menu`|✅|
